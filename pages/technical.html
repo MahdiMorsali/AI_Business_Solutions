@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هوش مصنوعی در خدمات فنی و ساختمانی | هوش مصنوعی بیزنس</title>
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/layout.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        .use-case-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+
+        .use-case-icon {
+            font-size: 2rem;
+            background: #e0e7ff;
+            color: var(--color-primary);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .presentation-box {
+            background: #f3f4f6;
+            border: 2px dashed #d1d5db;
+            border-radius: var(--radius-lg);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: 2rem 0;
+            color: #6b7280;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="ri-robot-2-line"></i>
+                    <span>هوش مصنوعی بیزنس</span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">خانه</a></li>
+                    <li><a href="../index.html#pain-points">چالش‌ها</a></li>
+                    <li><a href="../index.html#industries">صنایع</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary">دریافت مشاوره</a>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="hero"
+        style="background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.1) 0%, transparent 70%);">
+        <div class="container hero-content">
+            <span class="badge" style="background: white; color: var(--color-primary); margin-bottom: 1rem;">خدمات فنی و
+                مهندسی</span>
+            <h1>انقلاب هوش مصنوعی در <span class="highlight">صنعت ساختمان و خدمات فنی</span></h1>
+            <p>چگونه نقاشان، لوله‌کشان و پیمانکاران مدرن با ابزارهای ساده، مشتریان بیشتری جذب می‌کنند و خطاهای کار را به
+                صفر می‌رسانند؟</p>
+            <a href="#use-cases" class="btn btn-primary">مشاهده کاربردها</a>
+        </div>
+    </section>
+
+    <!-- Problems vs Solutions -->
+    <section id="comparison">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="card" style="border-right: 4px solid #EF4444;">
+                    <h3>⛔ روش سنتی (پر هزینه)</h3>
+                    <ul
+                        style="list-style: disc; margin-right: 1.5rem; margin-top: 1rem; color: var(--color-text-muted);">
+                        <li>محاسبات دستی و خطای انسانی در متراژ و مصالح</li>
+                        <li>فراموشی پیگیری مشتریان و از دست دادن پروژه</li>
+                        <li>تبلیغات دهان به دهان بدون رشد قابل توجه</li>
+                        <li>عدم توانایی در نشان دادن نتیجه نهایی به مشتری</li>
+                    </ul>
+                </div>
+                <div class="card" style="border-right: 4px solid #10B981;">
+                    <h3>✅ روش هوشمند (پرسود)</h3>
+                    <ul
+                        style="list-style: disc; margin-right: 1.5rem; margin-top: 1rem; color: var(--color-text-muted);">
+                        <li>تخمین دقیق هزینه و مصالح با اپلیکیشن‌های هوشمند</li>
+                        <li>سیستم یادآوری خودکار برای سرویس‌های دوره‌ای</li>
+                        <li>بازاریابی هدفمند برای پروژه‌های ساختمانی منطقه</li>
+                        <li>پیش‌نمایش تغییرات دکوراسیون قبل از شروع کار</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases List -->
+    <section id="use-cases" style="background-color: white;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">ابزارهای هوش مصنوعی برای هر شغل</h2>
+
+            <div class="grid grid-2">
+                <!-- Painter -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-paint-brush-line"></i></div>
+                    <div>
+                        <h3>نقاش ساختمان (The AI-Augmented Painter)</h3>
+                        <p>استفاده از هوش مصنوعی برای شبیه‌سازی رنگ روی دیوار مشتری قبل از خرید. مشتری عکس اتاق را
+                            می‌دهد، شما ۱۰ مدل رنگ را به او نشان می‌دهید.</p>
+                        <p><b>ابزار پیشنهادی:</b> VisualizeColor AI</p>
+                    </div>
+                </div>
+
+                <!-- Plumber -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-drop-line"></i></div>
+                    <div>
+                        <h3>تاسیسات و لوله‌کشی (The Data-Driven Plumber)</h3>
+                        <p>استفاده از سنسورهای هوشمند برای تشخیص نشتی قبل از خرابی. ارسال گزارش وضعیت لوله‌ها به موبایل
+                            مشتری.</p>
+                    </div>
+                </div>
+
+                <!-- Electrician -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-flashlight-line"></i></div>
+                    <div>
+                        <h3>برق‌کار و هوشمندسازی</h3>
+                        <p>طراحی سیستم‌های خانه هوشمند که الگوهای مصرف صاحب‌خانه را یاد می‌گیرند و هزینه برق را کاهش
+                            می‌دهند.</p>
+                    </div>
+                </div>
+
+                <!-- Cabinet Maker -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-hammer-line"></i></div>
+                    <div>
+                        <h3>کابینت‌ساز دیجیتال</h3>
+                        <p>طراحی سه‌بعدی آشپزخانه با هوش مصنوعی در کمتر از ۱۰ دقیقه بر اساس عکس محیط مشتری.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Presentation Embed -->
+    <section id="presentation">
+        <div class="container">
+            <h2 style="text-align: center;">ارائه کامل راهکارها</h2>
+            <div class="presentation-box">
+                <div style="font-size: 3rem; margin-bottom: 1rem;"><i class="ri-vidicon-line"></i></div>
+                <h3>فایل ارائه هوشمند</h3>
+                <p>در این بخش اسلایدها یا ویدیوی آموزشی قرار می‌گیرد</p>
+                <button class="btn btn-secondary" style="margin-top: 1rem;">دانلود فایل PDF</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specific Contact -->
+    <section id="contact" style="background-color: var(--color-primary); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2>شروع هوشمندسازی کسب و کار فنی شما</h2>
+            <p style="margin-bottom: 2rem; color: #E0E7FF;">برای دریافت مشاوره تخصصی در حوزه ساختمان و فنی، فرم زیر را
+                پر کنید.</p>
+            <a href="../index.html#contact" class="btn btn-secondary">درخواست مشاوره فنی</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div style="text-align: center; color: #6B7280;">
+                <a href="../index.html">بازگشت به صفحه اصلی</a>
+                <p style="margin-top: 1rem;">© ۱۴۰۴ هوش مصنوعی بیزنس</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

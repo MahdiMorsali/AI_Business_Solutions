@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هوش مصنوعی در خرده‌فروشی | هوش مصنوعی بیزنس</title>
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/layout.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        .use-case-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+
+        .use-case-icon {
+            font-size: 2rem;
+            background: #fce7f3;
+            color: #db2777;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .presentation-box {
+            background: #f3f4f6;
+            border: 2px dashed #d1d5db;
+            border-radius: var(--radius-lg);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: 2rem 0;
+            color: #6b7280;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="ri-robot-2-line"></i>
+                    <span>هوش مصنوعی بیزنس</span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">خانه</a></li>
+                    <li><a href="../index.html#pain-points">چالش‌ها</a></li>
+                    <li><a href="../index.html#industries">صنایع</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary">دریافت مشاوره</a>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="hero"
+        style="background: radial-gradient(circle at top right, rgba(219, 39, 119, 0.1) 0%, transparent 70%);">
+        <div class="container hero-content">
+            <span class="badge" style="background: white; color: #db2777; margin-bottom: 1rem;">خرده‌فروشی و
+                فروشگاه‌ها</span>
+            <h1>فروشگاه خود را <span class="highlight" style="color: #db2777;">مغناطیس مشتری</span> کنید</h1>
+            <p>چگونه سوپرمارکت‌ها، بوتیک‌ها و مغازه‌های محلی با هوش مصنوعی فروش خود را ۲ برابر می‌کنند؟</p>
+            <a href="#use-cases" class="btn btn-primary" style="background-color: #db2777;">مشاهده کاربردها</a>
+        </div>
+    </section>
+
+    <!-- Problems vs Solutions -->
+    <section id="comparison">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="card" style="border-right: 4px solid #EF4444;">
+                    <h3>⛔ دغدغه‌های مغازه‌دار سنتی</h3>
+                    <ul
+                        style="list-style: disc; margin-right: 1.5rem; margin-top: 1rem; color: var(--color-text-muted);">
+                        <li>جنس‌هایی که روی دستتان باد می‌کند (خواب سرمایه)</li>
+                        <li>نداشتن مشتری در ساعات خلوت روز</li>
+                        <li>نداشتن وقت برای مدیریت پیج اینستاگرام</li>
+                        <li>فراموش کردن بدهکاران و حساب‌های دفتری</li>
+                    </ul>
+                </div>
+                <div class="card" style="border-right: 4px solid #10B981;">
+                    <h3>✅ مغازه‌دار هوشمند</h3>
+                    <ul
+                        style="list-style: disc; margin-right: 1.5rem; margin-top: 1rem; color: var(--color-text-muted);">
+                        <li>پیش‌بینی اجناس پرفروش هفته آینده</li>
+                        <li>ارسال پیامک تخفیف خودکار به مشتریان وفادار</li>
+                        <li>ادمین هوشمند اینستاگرام که ۲۴ ساعته پاسخ می‌دهد</li>
+                        <li>حسابداری خودکار و یادآوری چک‌ها</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases List -->
+    <section id="use-cases" style="background-color: white;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">ابزارهای هوش مصنوعی برای فروشگاه‌ها</h2>
+
+            <div class="grid grid-2">
+                <!-- Grocery -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-shopping-basket-2-line"></i></div>
+                    <div>
+                        <h3>سوپرمارکت هوشمند</h3>
+                        <p>سیستم مدیریت موجودی که قبل از تمام شدن شیر و ماست، به صورت خودکار لیست سفارش را برای
+                            تأمین‌کننده می‌فرستد.</p>
+                    </div>
+                </div>
+
+                <!-- Bakery -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-store-3-line"></i></div>
+                    <div>
+                        <h3>نانوایی مدرن</h3>
+                        <p>پیش‌بینی میزان پخت نان بر اساس آب‌وهوا و روز هفته برای جلوگیری از دورریز نان و ضرر مالی.</p>
+                    </div>
+                </div>
+
+                <!-- Butcher -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-knife-line"></i></div>
+                    <div>
+                        <h3>قصابی دقیق</h3>
+                        <p>پیشنهاد برش‌های خاص گوشت به مشتریان بر اساس خریدهای قبلی آن‌ها (از طریق باشگاه مشتریان
+                            هوشمند).</p>
+                    </div>
+                </div>
+
+                <!-- Textile -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-t-shirt-line"></i></div>
+                    <div>
+                        <h3>پارچه و نساجی</h3>
+                        <p>آینه مجازی که به مشتری نشان می‌دهد این پارچه اگر لباس شود چه شکلی می‌شود.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Presentation Embed -->
+    <section id="presentation">
+        <div class="container">
+            <h2 style="text-align: center;">ویدوی آموزشی فروش</h2>
+            <div class="presentation-box">
+                <div style="font-size: 3rem; margin-bottom: 1rem;"><i class="ri-vidicon-line"></i></div>
+                <h3>استراتژی ورود به بازار</h3>
+                <p>ویدیوی آموزشی مخصوص خرده‌فروشان</p>
+                <button class="btn btn-secondary" style="margin-top: 1rem;">مشاهده ویدیو</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specific Contact -->
+    <section id="contact" style="background-color: #db2777; color: white;">
+        <div class="container" style="text-align: center;">
+            <h2>افزایش فروش مغازه شما از فردا</h2>
+            <p style="margin-bottom: 2rem; color: #fce7f3;">همین حالا برای مشاوره فروشگاه هوشمند اقدام کنید.</p>
+            <a href="../index.html#contact" class="btn btn-secondary"
+                style="color: #db2777; border-color: white;">درخواست مشاوره فروش</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div style="text-align: center; color: #6B7280;">
+                <a href="../index.html">بازگشت به صفحه اصلی</a>
+                <p style="margin-top: 1rem;">© ۱۴۰۴ هوش مصنوعی بیزنس</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

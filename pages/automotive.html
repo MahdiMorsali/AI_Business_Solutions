@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هوش مصنوعی در خدمات خودرویی | هوش مصنوعی بیزنس</title>
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/layout.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        .use-case-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+
+        .use-case-icon {
+            font-size: 2rem;
+            background: #fef3c7;
+            /* Light amber */
+            color: #d97706;
+            /* Amber 600 */
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .text-amber {
+            color: #d97706;
+        }
+
+        .bg-amber-btn {
+            background-color: #d97706;
+            color: white;
+            border-color: #d97706;
+        }
+
+        .bg-amber-btn:hover {
+            background-color: #b45309;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="ri-robot-2-line"></i>
+                    <span>هوش مصنوعی بیزنس</span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">خانه</a></li>
+                    <li><a href="../index.html#pain-points">چالش‌ها</a></li>
+                    <li><a href="../index.html#industries">صنایع</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary">دریافت مشاوره</a>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="hero"
+        style="background: radial-gradient(circle at top right, rgba(245, 158, 11, 0.1) 0%, transparent 70%);">
+        <div class="container hero-content">
+            <span class="badge" style="background: white; color: #d97706; margin-bottom: 1rem;">خدمات خودرویی</span>
+            <h1>تعمیرگاه و نمایشگاه <span class="highlight text-amber" style="color: #d97706;">هوشمند</span> آینده</h1>
+            <p>از عیب‌یا‌های هوشمند برای مکانیک‌ها تا سیستم‌های قیمت‌گذاری دقیق برای نمایشگاه‌داران.</p>
+            <a href="#use-cases" class="btn btn-primary bg-amber-btn">مشاهده کاربردها</a>
+        </div>
+    </section>
+
+    <!-- Problems vs Solutions -->
+    <section id="comparison">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="card" style="border-right: 4px solid #EF4444;">
+                    <h3>⛔ مشکلات رایج</h3>
+                    <ul
+                        style="list-style: disc; margin-right: 1.5rem; margin-top: 1rem; color: var(--color-text-muted);">
+                        <li>تشخیص اشتباه عیب خودرو و نارضایتی مشتری</li>
+                        <li>خواب سرمایه در قطعات یدکی کم‌مصرف</li>
+                        <li>قیمت‌گذاری هیجانی و غیردقیق روی خودروهای کارکرده</li>
+                        <li>مدیریت سخت نوبت‌های تعمیرگاه</li>
+                    </ul>
+                </div>
+                <div class="card" style="border-right: 4px solid #10B981;">
+                    <h3>✅ راهکار هوش مصنوعی</h3>
+                    <ul
+                        style="list-style: disc; margin-right: 1.5rem; margin-top: 1rem; color: var(--color-text-muted);">
+                        <li>دستیار هوشمند عیب‌یابی با دسترسی به دیتابیس جهانی</li>
+                        <li>مدیریت انبار هوشمند و پیش‌بینی قطعات مورد نیاز</li>
+                        <li>تخمین قیمت دقیق خودرو با تحلیل بازار لحظه‌ای</li>
+                        <li>رزرو آنلاین و تخمین زمان تعمیر دقیق</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases List -->
+    <section id="use-cases" style="background-color: white;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">ابزارهای هوش مصنوعی</h2>
+
+            <div class="grid grid-2">
+                <!-- Mechanic -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-tools-line"></i></div>
+                    <div>
+                        <h3>مکانیکی و تعمیرگاه</h3>
+                        <p>اسکن صدای موتور با موبایل و تشخیص خرابی توسط هوش مصنوعی (Sound Analysis AI).</p>
+                    </div>
+                </div>
+
+                <!-- Car Dealer -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-car-line"></i></div>
+                    <div>
+                        <h3>نمایشگاه خودرو</h3>
+                        <p>عکاسی حرفه‌ای از خودرو با موبایل و حذف پس‌زمینه + روتوش خودکار برای آگهی‌های فروش جذاب‌تر.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Spare Parts -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-settings-4-line"></i></div>
+                    <div>
+                        <h3>لوازم یدکی</h3>
+                        <p>تشخیص قطعه از روی عکس برای پیدا کردن سریع کد فنی و موجودی در انبار.</p>
+                    </div>
+                </div>
+
+                <!-- Detailing -->
+                <div class="use-case-item">
+                    <div class="use-case-icon"><i class="ri-sparkling-fill"></i></div>
+                    <div>
+                        <h3>صافکاری و دیتیلینگ</h3>
+                        <p>برآورد هزینه خسارت تصادف تنها با چند عکس از بدنه خودرو به کمک بینایی ماشین.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specific Contact -->
+    <section id="contact" style="background-color: #d97706; color: white;">
+        <div class="container" style="text-align: center;">
+            <h2>کسب و کار خودرویی خود را متمایز کنید</h2>
+            <p style="margin-bottom: 2rem; color: #fef3c7;">مشاوره رایگان برای پیاده‌سازی راهکارهای هوشمند.</p>
+            <a href="../index.html#contact" class="btn btn-secondary" style="color: #d97706;">درخواست مشاوره</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div style="text-align: center; color: #6B7280;">
+                <a href="../index.html">بازگشت به صفحه اصلی</a>
+                <p style="margin-top: 1rem;">© ۱۴۰۴ هوش مصنوعی بیزنس</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
